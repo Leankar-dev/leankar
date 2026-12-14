@@ -271,36 +271,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://leankar.dev/apps/campo-minado-evolution.html</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leankar.dev/apps/campo-minado-evolution.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leankar.dev/en/apps/campo-minado-evolution.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://leankar.dev/es/apps/campo-minado-evolution.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leankar.dev/apps/campo-minado-evolution.html"/>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://leankar.dev/en/apps/campo-minado-evolution.html</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leankar.dev/apps/campo-minado-evolution.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leankar.dev/en/apps/campo-minado-evolution.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://leankar.dev/es/apps/campo-minado-evolution.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leankar.dev/apps/campo-minado-evolution.html"/>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://leankar.dev/es/apps/campo-minado-evolution.html</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leankar.dev/apps/campo-minado-evolution.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leankar.dev/en/apps/campo-minado-evolution.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://leankar.dev/es/apps/campo-minado-evolution.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leankar.dev/apps/campo-minado-evolution.html"/>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://leankar.dev/apps/word-evolution.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leankar.dev/apps/word-evolution.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leankar.dev/en/apps/word-evolution.html"/>

@@ -595,9 +595,11 @@ function main() {
 
   // arquivos gerados que não pertencem mais ao escopo
   const orphans = [];
+  // Páginas que só redirecionam (ex.: app que ganhou site próprio) são escritas à mão e não são órfãs.
+  const isRedirect = rel => fs.readFileSync(path.join(ROOT, rel), 'utf8').includes('<meta http-equiv="refresh"');
   if (!only) for (const L of LANGS) (function walk(d) {
     const abs = path.join(ROOT, d); if (!fs.existsSync(abs)) return;
-    for (const e of fs.readdirSync(abs, { withFileTypes: true })) { const rel = `${d}/${e.name}`; if (e.isDirectory()) walk(rel); else if (e.name.endsWith('.html') && !outputs.has(rel)) orphans.push(rel); }
+    for (const e of fs.readdirSync(abs, { withFileTypes: true })) { const rel = `${d}/${e.name}`; if (e.isDirectory()) walk(rel); else if (e.name.endsWith('.html') && !outputs.has(rel) && !isRedirect(rel)) orphans.push(rel); }
   })(L);
 
   const stale = [], fresh = [];

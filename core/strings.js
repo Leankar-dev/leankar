@@ -169,6 +169,7 @@ const TRANSLATIONS = {
   'apps.link-site-game': { pt: 'Visitar site do jogo →', en: 'Visit the game website →', es: 'Visitar el sitio del juego →' },
   'apps.link-details': { pt: 'Ver detalhes →', en: 'See details →', es: 'Ver detalles →' },
   'apps.link-site':   { pt: 'Visitar Site',   en: 'Visit Site',    es: 'Visitar Sitio' },
+  'apps.link-view-site': { pt: 'Ver site →', en: 'View site →', es: 'Ver sitio →' },
   'apps.play-badge-alt': { pt: 'Disponível no Google Play', en: 'Available on Google Play', es: 'Disponible en Google Play' },
   'apps.campo-video-label': { pt: 'Vídeo de apresentação do Campo Minado Evolution', en: 'Campo Minado Evolution trailer', es: 'Video de presentación de Campo Minado Evolution' },
   'apps.campo-video-fallback': { pt: 'Seu navegador não suporta vídeo HTML5.', en: 'Your browser does not support HTML5 video.', es: 'Tu navegador no admite video HTML5.' },

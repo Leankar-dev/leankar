@@ -997,7 +997,13 @@
         ]
       },
       {
-        "translate": {},
+        "translate": {
+          "/3/url": {
+            "pt": "https://campominadoevolution.leankar.dev/",
+            "en": "https://campominadoevolution.leankar.dev/en/",
+            "es": "https://campominadoevolution.leankar.dev/es/"
+          }
+        },
         "keep": [
           "/*/name",
           "/*/applicationCategory",

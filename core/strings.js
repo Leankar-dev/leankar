@@ -458,7 +458,7 @@ const TRANSLATIONS = {
     en: "Returns street, neighborhood, city, state, area code, complement, and IBGE code (in the expandable details)",
     es: "Devuelve calle, barrio, ciudad, estado, código de área, complemento y código IBGE (en los detalles expandibles)",
   },
-  'cep.feature4': { pt: 'Tratamento de erros: CEP inválido, timeout e sem conexão', en: 'Error handling: invalid CEP, timeout, and no connection', es: 'Manejo de errores: CEP inválido, timeout y sin conexión' },
+  'cep.feature4': { pt: 'Tratamento de erros: CEP inválido, sem conexão e serviço indisponível', en: 'Error handling: invalid CEP, no connection, and service unavailable', es: 'Manejo de errores: CEP inválido, sin conexión y servicio no disponible' },
   'cep.feature5': {
     pt: "Copie o CEP ou o endereço completo com um toque",
     en: "Copy the CEP or the full address with one tap",
@@ -482,9 +482,9 @@ const TRANSLATIONS = {
     es: 'BuscaCep_las surgió de una necesidad concreta: durante las compras online, completar formularios de dirección con CEPs que no tienes memorizados es una fricción pequeña pero molesta. La app resuelve esto con una interfaz directa — campo de entrada, botón de búsqueda, resultado claro.',
   },
   'cep.about-p2': {
-    pt: 'A integração usa a <strong>API ViaCEP</strong>, serviço público mantido pela comunidade de desenvolvedores brasileiros, que cobre todos os CEPs do Brasil com dados atualizados. As requisições são feitas com <strong>Dio</strong>, com configuração de timeout para evitar telas travadas em conexões lentas.',
-    en: 'The integration uses the <strong>ViaCEP API</strong>, a public service maintained by the Brazilian developer community, covering every CEP in Brazil with up-to-date data. Requests are made with <strong>Dio</strong>, with timeout configuration to avoid frozen screens on slow connections.',
-    es: 'La integración usa la <strong>API ViaCEP</strong>, un servicio público mantenido por la comunidad de desarrolladores brasileños, que cubre todos los CEPs de Brasil con datos actualizados. Las solicitudes se hacen con <strong>Dio</strong>, con configuración de timeout para evitar pantallas congeladas en conexiones lentas.',
+    pt: 'A integração usa a <strong>API ViaCEP</strong>, serviço público mantido pela comunidade de desenvolvedores brasileiros, que cobre todos os CEPs do Brasil com dados atualizados. As requisições são feitas com <strong>Dio</strong>, e as falhas de conexão ou do serviço viram mensagens claras na tela.',
+    en: 'The integration uses the <strong>ViaCEP API</strong>, a public service maintained by the Brazilian developer community, covering every CEP in Brazil with up-to-date data. Requests are made with <strong>Dio</strong>, and connection or service failures turn into clear on-screen messages.',
+    es: 'La integración usa la <strong>API ViaCEP</strong>, un servicio público mantenido por la comunidad de desarrolladores brasileños, que cubre todos los CEPs de Brasil con datos actualizados. Las solicitudes se hacen con <strong>Dio</strong>, y los fallos de conexión o del servicio se convierten en mensajes claros en pantalla.',
   },
   'cep.about-p3': {
     pt: 'A busca por endereço é especialmente útil quando se conhece a rua mas não o CEP: basta informar o estado (UF), a cidade e o logradouro para receber uma lista com os CEPs correspondentes. Ideal para validar endereços de clientes ou localizar CEPs de bairros específicos.',

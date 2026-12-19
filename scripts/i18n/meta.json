@@ -325,9 +325,9 @@
             "es": "Copiar el CEP o la dirección completa con un toque"
           },
           "/featureList/5": {
-            "pt": "Tratamento de erros: CEP inválido, sem conexão e timeout",
-            "en": "Error handling: invalid CEP, no connection and timeout",
-            "es": "Manejo de errores: CEP inválido, sin conexión y tiempo de espera agotado"
+            "pt": "Tratamento de erros: CEP inválido, sem conexão e serviço indisponível",
+            "en": "Error handling: invalid CEP, no connection and service unavailable",
+            "es": "Manejo de errores: CEP inválido, sin conexión y servicio no disponible"
           },
           "/featureList/6": {
             "pt": "Integração com API ViaCEP",

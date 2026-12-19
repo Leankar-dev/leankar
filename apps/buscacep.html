@@ -92,7 +92,7 @@
       "Busca automática ao completar os 8 dígitos, com máscara 00000-000",
       "Retorna logradouro, bairro, cidade, estado, DDD, complemento e código IBGE",
       "Copiar o CEP ou o endereço completo com um toque",
-      "Tratamento de erros: CEP inválido, sem conexão e timeout",
+      "Tratamento de erros: CEP inválido, sem conexão e serviço indisponível",
       "Integração com API ViaCEP",
       "Aplicativo independente, sem vínculo com Correios, IBGE ou governo",
       "Interface escura e limpa, zero anúncios"
@@ -261,7 +261,7 @@
           <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="cep.feature2">Busca por endereço: UF + cidade + logradouro</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="cep.feature9">Busca automática ao completar os 8 dígitos, com máscara 00000-000</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="cep.feature3">Retorna logradouro, bairro, cidade, estado, DDD, complemento e código IBGE (nos detalhes expansíveis)</span></li>
-          <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="cep.feature4">Tratamento de erros: CEP inválido, timeout e sem conexão</span></li>
+          <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="cep.feature4">Tratamento de erros: CEP inválido, sem conexão e serviço indisponível</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="cep.feature5">Copie o CEP ou o endereço completo com um toque</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="cep.feature6">Integração com a API pública ViaCEP</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="cep.feature7">Desenvolvido com Riverpod + Dio (HTTP)</span></li>
@@ -272,7 +272,7 @@
       <section class="app-section reveal" id="sobre" aria-labelledby="sobre-title">
         <h2 id="sobre-title" data-i18n="app.about-title">Sobre o aplicativo</h2>
       <p data-i18n="cep.about-p1">O BuscaCep_las surgiu de uma necessidade concreta: durante compras online, preencher formulários de endereço com CEPs que não estão de cabeça é uma fricção pequena, mas irritante. O app resolve isso com uma interface direta — campo de entrada, botão de busca, resultado com clareza.</p>
-      <p data-i18n="cep.about-p2">A integração usa a <strong>API ViaCEP</strong>, serviço público mantido pela comunidade de desenvolvedores brasileiros, que cobre todos os CEPs do Brasil com dados atualizados. As requisições são feitas com <strong>Dio</strong>, com configuração de timeout para evitar telas travadas em conexões lentas.</p>
+      <p data-i18n="cep.about-p2">A integração usa a <strong>API ViaCEP</strong>, serviço público mantido pela comunidade de desenvolvedores brasileiros, que cobre todos os CEPs do Brasil com dados atualizados. As requisições são feitas com <strong>Dio</strong>, e as falhas de conexão ou do serviço viram mensagens claras na tela.</p>
       <p data-i18n="cep.about-p3">A busca por endereço é especialmente útil quando se conhece a rua mas não o CEP: basta informar o estado (UF), a cidade e o logradouro para receber uma lista com os CEPs correspondentes. Ideal para validar endereços de clientes ou localizar CEPs de bairros específicos.</p>
       <p data-i18n="cep.about-p4">O gerenciamento de estado é feito com <strong>Riverpod</strong>: cada consulta gera um estado reativo (carregando, sucesso, erro) que a UI consome diretamente, sem boilerplate. Isso mantém a interface responsiva e o código organizado conforme a complexidade cresce.</p>
       <p data-i18n="cep.about-p5">O app não armazena nenhum histórico de consultas, não pede permissões além do acesso à internet e não exibe nenhum tipo de anúncio. Gratuito sem asterisco.</p>

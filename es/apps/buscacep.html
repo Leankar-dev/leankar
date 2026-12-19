@@ -105,7 +105,7 @@
       "Búsqueda automática al completar los 8 dígitos, con máscara 00000-000",
       "Devuelve calle, barrio, ciudad, estado, código de área (DDD), complemento y código IBGE",
       "Copiar el CEP o la dirección completa con un toque",
-      "Manejo de errores: CEP inválido, sin conexión y tiempo de espera agotado",
+      "Manejo de errores: CEP inválido, sin conexión y servicio no disponible",
       "Integración con la API de ViaCEP",
       "App independiente, sin vínculo con Correios, IBGE ni el gobierno",
       "Interfaz oscura y limpia, sin anuncios"
@@ -274,7 +274,7 @@
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Búsqueda por dirección: estado + ciudad + calle</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Búsqueda automática al completar los 8 dígitos, con máscara 00000-000</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Devuelve calle, barrio, ciudad, estado, código de área, complemento y código IBGE (en los detalles expandibles)</span></li>
-          <li><span class="feature-check" aria-hidden="true">✓</span><span>Manejo de errores: CEP inválido, timeout y sin conexión</span></li>
+          <li><span class="feature-check" aria-hidden="true">✓</span><span>Manejo de errores: CEP inválido, sin conexión y servicio no disponible</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Copia el CEP o la dirección completa con un toque</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Integración con la API pública ViaCEP</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Desarrollado con Riverpod + Dio (HTTP)</span></li>
@@ -285,7 +285,7 @@
       <section class="app-section reveal" id="sobre" aria-labelledby="sobre-title">
         <h2 id="sobre-title">Sobre la app</h2>
       <p>BuscaCep_las surgió de una necesidad concreta: durante las compras online, completar formularios de dirección con CEPs que no tienes memorizados es una fricción pequeña pero molesta. La app resuelve esto con una interfaz directa — campo de entrada, botón de búsqueda, resultado claro.</p>
-      <p>La integración usa la <strong>API ViaCEP</strong>, un servicio público mantenido por la comunidad de desarrolladores brasileños, que cubre todos los CEPs de Brasil con datos actualizados. Las solicitudes se hacen con <strong>Dio</strong>, con configuración de timeout para evitar pantallas congeladas en conexiones lentas.</p>
+      <p>La integración usa la <strong>API ViaCEP</strong>, un servicio público mantenido por la comunidad de desarrolladores brasileños, que cubre todos los CEPs de Brasil con datos actualizados. Las solicitudes se hacen con <strong>Dio</strong>, y los fallos de conexión o del servicio se convierten en mensajes claros en pantalla.</p>
       <p>La búsqueda por dirección es especialmente útil cuando conoces la calle pero no el CEP: basta con indicar el estado, la ciudad y la calle para recibir una lista con los CEPs correspondientes. Ideal para validar direcciones de clientes o localizar CEPs de barrios específicos.</p>
       <p>La gestión de estado se hace con <strong>Riverpod</strong>: cada consulta genera un estado reactivo (cargando, éxito, error) que la UI consume directamente, sin boilerplate. Esto mantiene la interfaz responsiva y el código organizado a medida que crece la complejidad.</p>
       <p>La app no almacena ningún historial de consultas, no pide permisos más allá del acceso a internet y no muestra ningún tipo de anuncio. Gratis sin letra pequeña.</p>

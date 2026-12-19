@@ -105,7 +105,7 @@
       "Automatic search when the 8 digits are complete, with the 00000-000 mask",
       "Returns street, district, city, state, area code (DDD), complement and IBGE code",
       "Copy the CEP or the full address with one tap",
-      "Error handling: invalid CEP, no connection and timeout",
+      "Error handling: invalid CEP, no connection and service unavailable",
       "ViaCEP API integration",
       "Independent app, not affiliated with Correios, IBGE or the government",
       "Clean dark interface, no ads"
@@ -274,7 +274,7 @@
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Search by address: state + city + street</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Automatic search as soon as the 8 digits are entered, with a 00000-000 input mask</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Returns street, neighborhood, city, state, area code, complement, and IBGE code (in the expandable details)</span></li>
-          <li><span class="feature-check" aria-hidden="true">✓</span><span>Error handling: invalid CEP, timeout, and no connection</span></li>
+          <li><span class="feature-check" aria-hidden="true">✓</span><span>Error handling: invalid CEP, no connection, and service unavailable</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Copy the CEP or the full address with one tap</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Integration with the public ViaCEP API</span></li>
           <li><span class="feature-check" aria-hidden="true">✓</span><span>Built with Riverpod + Dio (HTTP)</span></li>
@@ -285,7 +285,7 @@
       <section class="app-section reveal" id="sobre" aria-labelledby="sobre-title">
         <h2 id="sobre-title">About the app</h2>
       <p>BuscaCep_las came from a real need: during online shopping, filling out address forms with CEPs you don't have memorized is a small but annoying friction. The app solves this with a straightforward interface — input field, search button, clear result.</p>
-      <p>The integration uses the <strong>ViaCEP API</strong>, a public service maintained by the Brazilian developer community, covering every CEP in Brazil with up-to-date data. Requests are made with <strong>Dio</strong>, with timeout configuration to avoid frozen screens on slow connections.</p>
+      <p>The integration uses the <strong>ViaCEP API</strong>, a public service maintained by the Brazilian developer community, covering every CEP in Brazil with up-to-date data. Requests are made with <strong>Dio</strong>, and connection or service failures turn into clear on-screen messages.</p>
       <p>The address search is especially useful when you know the street but not the CEP: just enter the state, city, and street to get a list of matching CEPs. Ideal for validating customer addresses or finding CEPs for specific neighborhoods.</p>
       <p>State management is handled with <strong>Riverpod</strong>: each query generates a reactive state (loading, success, error) that the UI consumes directly, with no boilerplate. This keeps the interface responsive and the code organized as complexity grows.</p>
       <p>The app doesn't store any query history, doesn't ask for permissions beyond internet access, and doesn't show any kind of ad. Free, no asterisk.</p>

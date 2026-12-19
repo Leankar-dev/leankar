@@ -365,133 +365,6 @@
       }
     ]
   },
-  "apps/lista-da-casa.html": {
-    "head": {
-      "title": {
-        "pt": "Lista da Casa — App de Lista de Compras Android | leankar.dev",
-        "en": "Lista da Casa — Shopping List App for Android | leankar.dev",
-        "es": "Lista da Casa — App de lista de compras para Android | leankar.dev"
-      },
-      "description": {
-        "pt": "Lista da Casa — app de lista de compras para Android. Funciona sem internet (SQLite local), múltiplas listas, gráficos de gastos e interface neumórfica. Gratuito, com anúncios.",
-        "en": "Lista da Casa — shopping list app for Android. Works without internet (local SQLite), multiple lists, spending charts and a neumorphic interface. Free, with ads.",
-        "es": "Lista da Casa — app de lista de compras para Android. Funciona sin internet (SQLite local), varias listas, gráficos de gastos e interfaz neumórfica. Gratis, con anuncios."
-      },
-      "ogTitle": {
-        "pt": "Lista da Casa — App de Lista de Compras Android",
-        "en": "Lista da Casa — Shopping List App for Android",
-        "es": "Lista da Casa — App de lista de compras para Android"
-      },
-      "ogDescription": {
-        "pt": "App de lista de compras que funciona sem internet, com SQLite. Múltiplas listas, categorias, gráficos de gastos e interface neumórfica. Gratuito, com anúncios.",
-        "en": "Shopping list app that works without internet, with SQLite. Multiple lists, categories, spending charts and a neumorphic interface. Free, with ads.",
-        "es": "App de lista de compras que funciona sin internet, con SQLite. Varias listas, categorías, gráficos de gastos e interfaz neumórfica. Gratis, con anuncios."
-      },
-      "twitterTitle": {
-        "pt": "Lista da Casa — App de Lista de Compras Android",
-        "en": "Lista da Casa — Shopping List App for Android",
-        "es": "Lista da Casa — App de lista de compras para Android"
-      },
-      "twitterDescription": {
-        "pt": "Lista de compras que funciona sem internet, com SQLite, categorias, gráficos de gastos e design neumórfico. Gratuito para Android, com anúncios.",
-        "en": "Shopping list that works without internet, with SQLite, categories, spending charts and neumorphic design. Free for Android, with ads.",
-        "es": "Lista de compras que funciona sin internet, con SQLite, categorías, gráficos de gastos y diseño neumórfico. Gratis para Android, con anuncios."
-      },
-      "imageAlt": {
-        "pt": "Ícone e nome do app Lista da Casa, com a frase: Listas de compras por mercado, com histórico e gráficos de gastos. Sem cadastro.",
-        "en": "Lista da Casa app icon and name, with the line: Shopping lists by store, with history and spending charts. No sign-up.",
-        "es": "Ícono y nombre de la app Lista da Casa, con la frase: Listas de compras por mercado, con historial y gráficos de gastos. Sin registro."
-      }
-    },
-    "jsonld": [
-      {
-        "translate": {
-          "/softwareRequirements": {
-            "pt": "Android 7.0 ou superior",
-            "en": "Android 7.0 or higher",
-            "es": "Android 7.0 o superior"
-          },
-          "/description": {
-            "pt": "App de lista de compras para Android. Funciona sem internet, com Drift (SQLite), múltiplas listas simultâneas, categorias, preços, histórico e gráficos de gastos mensais.",
-            "en": "Shopping list app for Android. Works without internet, with Drift (SQLite), multiple simultaneous lists, categories, prices, history and monthly spending charts.",
-            "es": "App de lista de compras para Android. Funciona sin internet, con Drift (SQLite), varias listas simultáneas, categorías, precios, historial y gráficos de gastos mensuales."
-          },
-          "/video/name": {
-            "pt": "Lista da Casa — vídeo de apresentação",
-            "en": "Lista da Casa — trailer",
-            "es": "Lista da Casa — video de presentación"
-          },
-          "/video/description": {
-            "pt": "Apresentação da Lista da Casa: como montar a lista, marcar itens no carrinho e consultar o histórico de compras.",
-            "en": "Lista da Casa trailer: how to build the list, tick items into the cart and check the purchase history.",
-            "es": "Presentación de Lista da Casa: cómo armar la lista, marcar artículos en el carrito y consultar el historial de compras."
-          },
-          "/featureList/0": {
-            "pt": "Múltiplas listas simultâneas",
-            "en": "Multiple simultaneous lists",
-            "es": "Varias listas simultáneas"
-          },
-          "/featureList/1": {
-            "pt": "Itens com categoria, quantidade e preço",
-            "en": "Items with category, quantity and price",
-            "es": "Artículos con categoría, cantidad y precio"
-          },
-          "/featureList/2": {
-            "pt": "20 categorias com ícone e cor",
-            "en": "20 categories with icon and color",
-            "es": "20 categorías con ícono y color"
-          },
-          "/featureList/3": {
-            "pt": "Gestão de mercados: cadastro e edição de estabelecimentos",
-            "en": "Store management: add and edit stores",
-            "es": "Gestión de comercios: alta y edición de establecimientos"
-          },
-          "/featureList/4": {
-            "pt": "Marcação de itens no carrinho",
-            "en": "Mark items as in the cart",
-            "es": "Marcado de artículos en el carrito"
-          },
-          "/featureList/5": {
-            "pt": "Histórico de compras finalizadas",
-            "en": "History of completed purchases",
-            "es": "Historial de compras finalizadas"
-          },
-          "/featureList/6": {
-            "pt": "Totais por mês, média mensal e gráfico de pizza por categoria",
-            "en": "Monthly totals, monthly average and a pie chart by category",
-            "es": "Totales por mes, promedio mensual y gráfico circular por categoría"
-          },
-          "/featureList/7": {
-            "pt": "Funciona sem internet, com dados salvos no aparelho (Drift/SQLite)",
-            "en": "Works without internet, with data saved on the device (Drift/SQLite)",
-            "es": "Funciona sin internet, con datos guardados en el dispositivo (Drift/SQLite)"
-          },
-          "/featureList/8": {
-            "pt": "3 idiomas: português, inglês e espanhol",
-            "en": "3 languages: Portuguese, English and Spanish",
-            "es": "3 idiomas: portugués, inglés y español"
-          }
-        },
-        "keep": [
-          "/name",
-          "/applicationCategory",
-          "/operatingSystem",
-          "/offers/price",
-          "/offers/priceCurrency",
-          "/installUrl",
-          "/image",
-          "/screenshot/*",
-          "/author/name",
-          "/author/url",
-          "/inLanguage/*",
-          "/video/thumbnailUrl",
-          "/video/contentUrl",
-          "/video/uploadDate",
-          "/video/duration"
-        ]
-      }
-    ]
-  },
   "apps/word-evolution.html": {
     "head": {
       "title": {
@@ -880,6 +753,11 @@
       },
       {
         "translate": {
+          "/2/url": {
+            "pt": "https://listadacasa.leankar.dev/",
+            "en": "https://listadacasa.leankar.dev/en/",
+            "es": "https://listadacasa.leankar.dev/es/"
+          },
           "/3/url": {
             "pt": "https://campominadoevolution.leankar.dev/",
             "en": "https://campominadoevolution.leankar.dev/en/",

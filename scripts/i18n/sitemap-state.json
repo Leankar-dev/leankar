@@ -1,8 +1,8 @@
 {
   "_v": 2,
   "index.html": {
-    "hash": "022df309dd577596",
-    "lastmod": "2026-12-14"
+    "hash": "a6a1c3768b39e878",
+    "lastmod": "2026-12-19"
   },
   "privacy.html": {
     "hash": "ddf72eb6966f1a2c",
@@ -30,10 +30,6 @@
   },
   "apps/buscacep.html": {
     "hash": "0db72f33d9466824",
-    "lastmod": "2026-11-15"
-  },
-  "apps/lista-da-casa.html": {
-    "hash": "dc608cc132809ee5",
     "lastmod": "2026-11-15"
   },
   "apps/word-evolution.html": {

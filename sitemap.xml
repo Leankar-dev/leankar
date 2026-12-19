@@ -211,36 +211,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://leankar.dev/apps/buscacep.html</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leankar.dev/apps/buscacep.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leankar.dev/en/apps/buscacep.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://leankar.dev/es/apps/buscacep.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leankar.dev/apps/buscacep.html"/>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://leankar.dev/en/apps/buscacep.html</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leankar.dev/apps/buscacep.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leankar.dev/en/apps/buscacep.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://leankar.dev/es/apps/buscacep.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leankar.dev/apps/buscacep.html"/>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://leankar.dev/es/apps/buscacep.html</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leankar.dev/apps/buscacep.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leankar.dev/en/apps/buscacep.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://leankar.dev/es/apps/buscacep.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leankar.dev/apps/buscacep.html"/>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://leankar.dev/apps/word-evolution.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leankar.dev/apps/word-evolution.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leankar.dev/en/apps/word-evolution.html"/>

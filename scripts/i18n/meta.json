@@ -238,133 +238,6 @@
       }
     ]
   },
-  "apps/buscacep.html": {
-    "head": {
-      "title": {
-        "pt": "BuscaCep_Las — Consulta de CEP para Android | leankar.dev",
-        "en": "BuscaCep_Las — Brazilian Postal Code (CEP) Lookup for Android | leankar.dev",
-        "es": "BuscaCep_Las — Consulta de CEP (código postal de Brasil) para Android | leankar.dev"
-      },
-      "description": {
-        "pt": "BuscaCep_Las — app Flutter Android para consulta de CEP via ViaCEP. Busca por código ou endereço. Interface escura e limpa, gratuito, sem anúncios.",
-        "en": "BuscaCep_Las — Flutter Android app to look up Brazilian postal codes (CEP) via ViaCEP. Search by code or address. Clean dark interface, free, no ads.",
-        "es": "BuscaCep_Las — app Flutter para Android para consultar CEP (códigos postales de Brasil) con ViaCEP. Búsqueda por código o dirección. Interfaz oscura y limpia, gratis, sin anuncios."
-      },
-      "ogTitle": {
-        "pt": "BuscaCep_Las — Consulta de CEP para Android",
-        "en": "BuscaCep_Las — Brazilian CEP Lookup for Android",
-        "es": "BuscaCep_Las — Consulta de CEP de Brasil para Android"
-      },
-      "ogDescription": {
-        "pt": "Consulte CEPs do Brasil por código ou endereço. Interface escura e limpa, sem anúncios, integração com ViaCEP.",
-        "en": "Look up Brazilian postal codes (CEP) by code or address. Clean dark interface, no ads, ViaCEP integration.",
-        "es": "Consulta CEPs de Brasil por código o dirección. Interfaz oscura y limpia, sin anuncios, integración con ViaCEP."
-      },
-      "twitterTitle": {
-        "pt": "BuscaCep_Las — Consulta de CEP para Android",
-        "en": "BuscaCep_Las — Brazilian CEP Lookup for Android",
-        "es": "BuscaCep_Las — Consulta de CEP de Brasil para Android"
-      },
-      "twitterDescription": {
-        "pt": "Consulte CEPs do Brasil por código ou endereço. Integração ViaCEP, Flutter, gratuito e sem anúncios.",
-        "en": "Look up Brazilian CEPs by code or address. ViaCEP integration, Flutter, free and no ads.",
-        "es": "Consulta CEP de Brasil por código o dirección. Integración con ViaCEP, Flutter, gratis y sin anuncios."
-      },
-      "imageAlt": {
-        "pt": "Ícone e nome do app BuscaCep_las, com a frase: Consulte qualquer CEP do Brasil por código ou por endereço, em segundos.",
-        "en": "BuscaCep_las app icon and name, with the line: Look up any postal code (CEP) in Brazil by code or by address, in seconds.",
-        "es": "Ícono y nombre de la app BuscaCep_las, con la frase: Consulta cualquier CEP de Brasil por código o por dirección, en segundos."
-      }
-    },
-    "jsonld": [
-      {
-        "translate": {
-          "/softwareRequirements": {
-            "pt": "Android 7.0 ou superior",
-            "en": "Android 7.0 or higher",
-            "es": "Android 7.0 o superior"
-          },
-          "/description": {
-            "pt": "App Android para consulta de CEPs brasileiros via API ViaCEP. Busca por código direto ou por endereço (UF, cidade, logradouro). Interface escura e limpa, sem anúncios.",
-            "en": "Android app to look up Brazilian postal codes (CEP) through the ViaCEP API. Search by code or by address (state, city, street). Clean dark interface, no ads.",
-            "es": "App Android para consultar CEP brasileños con la API de ViaCEP. Búsqueda por código o por dirección (estado, ciudad, calle). Interfaz oscura y limpia, sin anuncios."
-          },
-          "/video/name": {
-            "pt": "BuscaCep_Las — vídeo de apresentação",
-            "en": "BuscaCep_Las — trailer",
-            "es": "BuscaCep_Las — video de presentación"
-          },
-          "/video/description": {
-            "pt": "Apresentação do BuscaCep_Las: consulta de CEP por código ou por endereço, com resultado completo via ViaCEP.",
-            "en": "BuscaCep_Las trailer: CEP lookup by code or by address, with the full result from ViaCEP.",
-            "es": "Presentación de BuscaCep_Las: consulta de CEP por código o por dirección, con el resultado completo de ViaCEP."
-          },
-          "/featureList/0": {
-            "pt": "Busca de CEP por código direto",
-            "en": "Postal code (CEP) lookup by code",
-            "es": "Búsqueda de CEP por código directo"
-          },
-          "/featureList/1": {
-            "pt": "Busca por endereço: UF, cidade e logradouro",
-            "en": "Address search: state, city and street",
-            "es": "Búsqueda por dirección: estado, ciudad y calle"
-          },
-          "/featureList/2": {
-            "pt": "Busca automática ao completar os 8 dígitos, com máscara 00000-000",
-            "en": "Automatic search when the 8 digits are complete, with the 00000-000 mask",
-            "es": "Búsqueda automática al completar los 8 dígitos, con máscara 00000-000"
-          },
-          "/featureList/3": {
-            "pt": "Retorna logradouro, bairro, cidade, estado, DDD, complemento e código IBGE",
-            "en": "Returns street, district, city, state, area code (DDD), complement and IBGE code",
-            "es": "Devuelve calle, barrio, ciudad, estado, código de área (DDD), complemento y código IBGE"
-          },
-          "/featureList/4": {
-            "pt": "Copiar o CEP ou o endereço completo com um toque",
-            "en": "Copy the CEP or the full address with one tap",
-            "es": "Copiar el CEP o la dirección completa con un toque"
-          },
-          "/featureList/5": {
-            "pt": "Tratamento de erros: CEP inválido, sem conexão e serviço indisponível",
-            "en": "Error handling: invalid CEP, no connection and service unavailable",
-            "es": "Manejo de errores: CEP inválido, sin conexión y servicio no disponible"
-          },
-          "/featureList/6": {
-            "pt": "Integração com API ViaCEP",
-            "en": "ViaCEP API integration",
-            "es": "Integración con la API de ViaCEP"
-          },
-          "/featureList/7": {
-            "pt": "Aplicativo independente, sem vínculo com Correios, IBGE ou governo",
-            "en": "Independent app, not affiliated with Correios, IBGE or the government",
-            "es": "App independiente, sin vínculo con Correios, IBGE ni el gobierno"
-          },
-          "/featureList/8": {
-            "pt": "Interface escura e limpa, zero anúncios",
-            "en": "Clean dark interface, no ads",
-            "es": "Interfaz oscura y limpia, sin anuncios"
-          }
-        },
-        "keep": [
-          "/name",
-          "/applicationCategory",
-          "/operatingSystem",
-          "/offers/price",
-          "/offers/priceCurrency",
-          "/installUrl",
-          "/image",
-          "/screenshot/*",
-          "/author/name",
-          "/author/url",
-          "/inLanguage/*",
-          "/video/thumbnailUrl",
-          "/video/contentUrl",
-          "/video/uploadDate",
-          "/video/duration"
-        ]
-      }
-    ]
-  },
   "apps/word-evolution.html": {
     "head": {
       "title": {
@@ -753,6 +626,11 @@
       },
       {
         "translate": {
+          "/1/url": {
+            "pt": "https://buscacep.leankar.dev/",
+            "en": "https://buscacep.leankar.dev/en/",
+            "es": "https://buscacep.leankar.dev/es/"
+          },
           "/2/url": {
             "pt": "https://listadacasa.leankar.dev/",
             "en": "https://listadacasa.leankar.dev/en/",

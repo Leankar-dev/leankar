@@ -1,7 +1,7 @@
 {
   "_v": 2,
   "index.html": {
-    "hash": "25b2c08597644546",
+    "hash": "45ba61b32ded39c5",
     "lastmod": "2026-12-19"
   },
   "privacy.html": {
@@ -27,10 +27,6 @@
   "apps/calculadora-leankar.html": {
     "hash": "3c4eac2b5351c0ea",
     "lastmod": "2026-11-15"
-  },
-  "apps/buscacep.html": {
-    "hash": "571d6a9e89db7074",
-    "lastmod": "2026-12-19"
   },
   "apps/word-evolution.html": {
     "hash": "52bab436464854f7",

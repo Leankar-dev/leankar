@@ -37,7 +37,7 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="BuscaCep_las — Consulta de CEP para Android" />
-  <meta property="og:description" content="Consulte qualquer CEP do Brasil por código ou endereço. Interface escura e limpa, sem anúncios, integração com ViaCEP." />
+  <meta property="og:description" content="Consulte CEPs do Brasil por código ou endereço. Interface escura e limpa, sem anúncios, integração com ViaCEP." />
   <meta property="og:url" content="https://leankar.dev/apps/buscacep.html" />
   <meta property="og:image" content="https://leankar.dev/assets/og/buscacep.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
@@ -155,7 +155,7 @@
             <img src="../assets/logos/buscacep-280.webp" width="140" height="140" alt="BuscaCep_las" class="app-page-logo" />
             <span class="app-category"><span data-i18n="apps.cat-utilidades">Utilidades</span></span>
             <h1><span class="gradient-text">BuscaCep</span>_las</h1>
-            <p class="app-tagline"><span data-i18n="cep.lead">Consulte qualquer CEP do Brasil por código ou por endereço, em segundos.</span></p>
+            <p class="app-tagline"><span data-i18n="cep.lead">Consulte CEPs do Brasil por código ou por endereço, em segundos.</span></p>
             <div class="app-tags"><span class="tag">Flutter</span> <span class="tag">Riverpod</span> <span class="tag">ViaCEP</span></div>
             <ul class="app-trust">
               <li data-i18n="apps.badge-free">Gratuito</li>
@@ -192,7 +192,7 @@
         <li class="app-benefit">
           <svg class="app-benefit-ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
           <h3 data-i18n="cep.benefit2-t">Não sabe o CEP? Busque</h3>
-          <p data-i18n="cep.benefit2-d">Pesquise por UF, cidade e logradouro e veja todos os CEPs da rua em uma lista.</p>
+          <p data-i18n="cep.benefit2-d">Pesquise por UF, cidade e logradouro e veja os CEPs da rua em uma lista.</p>
         </li>
         <li class="app-benefit">
           <svg class="app-benefit-ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
@@ -226,8 +226,8 @@
         </figure>
         <figure class="app-shot app-shot--bare">
           <img src="../assets/apps/buscacep/05-lista-enderecos.webp" width="540" height="960" loading="lazy" decoding="async"
-               alt="Lista com todos os CEPs encontrados para a rua" data-i18n-alt="cep.shot5-alt" />
-          <figcaption data-i18n="cep.shot5-cap">Todos os CEPs da rua</figcaption>
+               alt="Lista com os CEPs encontrados para a rua" data-i18n-alt="cep.shot5-alt" />
+          <figcaption data-i18n="cep.shot5-cap">CEPs da rua</figcaption>
         </figure>
         <figure class="app-shot app-shot--bare">
           <img src="../assets/apps/buscacep/06-configuracoes.webp" width="540" height="960" loading="lazy" decoding="async"
@@ -272,7 +272,7 @@
       <section class="app-section reveal" id="sobre" aria-labelledby="sobre-title">
         <h2 id="sobre-title" data-i18n="app.about-title">Sobre o aplicativo</h2>
       <p data-i18n="cep.about-p1">O BuscaCep_las surgiu de uma necessidade concreta: durante compras online, preencher formulários de endereço com CEPs que não estão de cabeça é uma fricção pequena, mas irritante. O app resolve isso com uma interface direta — campo de entrada, botão de busca, resultado com clareza.</p>
-      <p data-i18n="cep.about-p2">A integração usa a <strong>API ViaCEP</strong>, serviço público mantido pela comunidade de desenvolvedores brasileiros, que cobre todos os CEPs do Brasil com dados atualizados. As requisições são feitas com <strong>Dio</strong>, e as falhas de conexão ou do serviço viram mensagens claras na tela.</p>
+      <p data-i18n="cep.about-p2">A integração usa a <strong>API ViaCEP</strong>, um webservice gratuito de consulta de CEPs do Brasil. As requisições são feitas com <strong>Dio</strong>, e as falhas de conexão ou do serviço viram mensagens claras na tela.</p>
       <p data-i18n="cep.about-p3">A busca por endereço é especialmente útil quando se conhece a rua mas não o CEP: basta informar o estado (UF), a cidade e o logradouro para receber uma lista com os CEPs correspondentes. Ideal para validar endereços de clientes ou localizar CEPs de bairros específicos.</p>
       <p data-i18n="cep.about-p4">O gerenciamento de estado é feito com <strong>Riverpod</strong>: cada consulta gera um estado reativo (carregando, sucesso, erro) que a UI consome diretamente, sem boilerplate. Isso mantém a interface responsiva e o código organizado conforme a complexidade cresce.</p>
       <p data-i18n="cep.about-p5">O app não armazena nenhum histórico de consultas, não pede permissões além do acesso à internet e não exibe nenhum tipo de anúncio. Gratuito sem asterisco.</p>
@@ -301,7 +301,7 @@
             <span data-i18n="cep.faq1-q">Que API é usada para consultar os CEPs?</span><span class="faq-icon" aria-hidden="true">+</span>
           </button>
           <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
-            <div class="faq-answer-inner" data-i18n="cep.faq1-a">O app usa a API pública <strong>ViaCEP</strong> (viacep.com.br), um serviço gratuito e amplamente utilizado no Brasil que cobre todos os CEPs do território nacional com dados atualizados. A requisição é feita diretamente do app para a API sem nenhum intermediário.</div>
+            <div class="faq-answer-inner" data-i18n="cep.faq1-a">O app usa a API pública <strong>ViaCEP</strong> (viacep.com.br), um serviço gratuito e amplamente utilizado no Brasil. A requisição é feita diretamente do app para a API sem nenhum intermediário.</div>
           </div>
         </li>
 
@@ -337,7 +337,7 @@
             <span data-i18n="cep.faq5-q">Como funciona a busca por endereço?</span><span class="faq-icon" aria-hidden="true">+</span>
           </button>
           <div class="faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5">
-            <div class="faq-answer-inner" data-i18n="cep.faq5-a">Na aba de busca por endereço, informe o estado (UF de 2 letras, ex: SP), a cidade e o logradouro (nome da rua, avenida etc.). O app consulta a ViaCEP e retorna uma lista com todos os CEPs que correspondem ao endereço informado.</div>
+            <div class="faq-answer-inner" data-i18n="cep.faq5-a">Na aba de busca por endereço, informe o estado (UF de 2 letras, ex: SP), a cidade e o logradouro (nome da rua, avenida etc.). O app consulta a ViaCEP e retorna uma lista com os CEPs que correspondem ao endereço informado, no máximo 50, que é o limite do ViaCEP.</div>
           </div>
         </li>
 
@@ -362,7 +362,7 @@
       </section>
 
       <div class="article-cta reveal">
-        <p data-i18n="cep.cta-text">Consulte qualquer CEP do Brasil. Gratuito, rápido e sem anúncios.</p>
+        <p data-i18n="cep.cta-text">Consulte CEPs do Brasil. Gratuito, rápido e sem anúncios.</p>
         <a href="https://play.google.com/store/apps/details?id=dev.leankar.buscaceplas&pcampaignid=web_share"
           class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="app.cta-btn">
           Baixar no Google Play

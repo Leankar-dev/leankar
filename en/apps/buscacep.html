@@ -38,7 +38,7 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="BuscaCep_las — Brazilian CEP Lookup for Android" />
-  <meta property="og:description" content="Look up any Brazilian postal code (CEP) by code or address. Clean dark interface, no ads, ViaCEP integration." />
+  <meta property="og:description" content="Look up Brazilian postal codes (CEP) by code or address. Clean dark interface, no ads, ViaCEP integration." />
   <meta property="og:url" content="https://leankar.dev/en/apps/buscacep.html" />
   <meta property="og:image" content="https://leankar.dev/assets/og/en/buscacep.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
@@ -168,7 +168,7 @@
             <img src="/assets/logos/buscacep-280.webp" width="140" height="140" alt="BuscaCep_las" class="app-page-logo" />
             <span class="app-category"><span>Utilities</span></span>
             <h1><span class="gradient-text">BuscaCep</span>_las</h1>
-            <p class="app-tagline"><span>Look up any postal code (CEP) in Brazil by code or by address, in seconds.</span></p>
+            <p class="app-tagline"><span>Look up Brazilian postal codes (CEP) by code or by address, in seconds.</span></p>
             <div class="app-tags"><span class="tag">Flutter</span> <span class="tag">Riverpod</span> <span class="tag">ViaCEP</span></div>
             <ul class="app-trust">
               <li>Free</li>
@@ -205,7 +205,7 @@
         <li class="app-benefit">
           <svg class="app-benefit-ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
           <h3>Don’t know the CEP? Search</h3>
-          <p>Search by state, city and street and see every CEP on the street in a list.</p>
+          <p>Search by state, city and street and see the CEPs on the street in a list.</p>
         </li>
         <li class="app-benefit">
           <svg class="app-benefit-ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
@@ -239,8 +239,8 @@
         </figure>
         <figure class="app-shot app-shot--bare">
           <img src="/assets/apps/buscacep/05-lista-enderecos.webp" width="540" height="960" loading="lazy" decoding="async"
-               alt="List with all the CEPs found for the street" />
-          <figcaption>Every CEP on the street</figcaption>
+               alt="List with the CEPs found for the street" />
+          <figcaption>CEPs on the street</figcaption>
         </figure>
         <figure class="app-shot app-shot--bare">
           <img src="/assets/apps/buscacep/06-configuracoes.webp" width="540" height="960" loading="lazy" decoding="async"
@@ -285,7 +285,7 @@
       <section class="app-section reveal" id="sobre" aria-labelledby="sobre-title">
         <h2 id="sobre-title">About the app</h2>
       <p>BuscaCep_las came from a real need: during online shopping, filling out address forms with CEPs you don't have memorized is a small but annoying friction. The app solves this with a straightforward interface — input field, search button, clear result.</p>
-      <p>The integration uses the <strong>ViaCEP API</strong>, a public service maintained by the Brazilian developer community, covering every CEP in Brazil with up-to-date data. Requests are made with <strong>Dio</strong>, and connection or service failures turn into clear on-screen messages.</p>
+      <p>The integration uses the <strong>ViaCEP API</strong>, a free web service for looking up Brazilian postal codes. Requests are made with <strong>Dio</strong>, and connection or service failures turn into clear on-screen messages.</p>
       <p>The address search is especially useful when you know the street but not the CEP: just enter the state, city, and street to get a list of matching CEPs. Ideal for validating customer addresses or finding CEPs for specific neighborhoods.</p>
       <p>State management is handled with <strong>Riverpod</strong>: each query generates a reactive state (loading, success, error) that the UI consumes directly, with no boilerplate. This keeps the interface responsive and the code organized as complexity grows.</p>
       <p>The app doesn't store any query history, doesn't ask for permissions beyond internet access, and doesn't show any kind of ad. Free, no asterisk.</p>
@@ -314,7 +314,7 @@
             <span>Which API is used to look up CEPs?</span><span class="faq-icon" aria-hidden="true">+</span>
           </button>
           <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
-            <div class="faq-answer-inner">The app uses the public <strong>ViaCEP</strong> API (viacep.com.br), a free, widely used service in Brazil that covers every CEP in the country with up-to-date data. The request goes directly from the app to the API with no intermediary.</div>
+            <div class="faq-answer-inner">The app uses the public <strong>ViaCEP</strong> API (viacep.com.br), a free, widely used service in Brazil. The request goes directly from the app to the API with no intermediary.</div>
           </div>
         </li>
 
@@ -350,7 +350,7 @@
             <span>How does the address search work?</span><span class="faq-icon" aria-hidden="true">+</span>
           </button>
           <div class="faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5">
-            <div class="faq-answer-inner">On the address search tab, enter the state (2-letter code, e.g. SP), the city, and the street name. The app queries ViaCEP and returns a list of every CEP matching the address you entered.</div>
+            <div class="faq-answer-inner">On the address search tab, enter the state (2-letter code, e.g. SP), the city, and the street name. The app queries ViaCEP and returns a list of the CEPs matching the address you entered, up to 50, which is the ViaCEP limit.</div>
           </div>
         </li>
 
@@ -375,7 +375,7 @@
       </section>
 
       <div class="article-cta reveal">
-        <p>Look up any CEP in Brazil. Free, fast, and ad-free.</p>
+        <p>Look up Brazilian CEPs. Free, fast, and ad-free.</p>
         <a href="https://play.google.com/store/apps/details?id=dev.leankar.buscaceplas&pcampaignid=web_share"
           class="btn btn-primary" target="_blank" rel="noopener noreferrer">Download on Google Play</a>
       </div>

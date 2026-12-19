@@ -256,9 +256,9 @@
         "es": "BuscaCep_las — Consulta de CEP de Brasil para Android"
       },
       "ogDescription": {
-        "pt": "Consulte qualquer CEP do Brasil por código ou endereço. Interface escura e limpa, sem anúncios, integração com ViaCEP.",
-        "en": "Look up any Brazilian postal code (CEP) by code or address. Clean dark interface, no ads, ViaCEP integration.",
-        "es": "Consulta cualquier CEP de Brasil por código o dirección. Interfaz oscura y limpia, sin anuncios, integración con ViaCEP."
+        "pt": "Consulte CEPs do Brasil por código ou endereço. Interface escura e limpa, sem anúncios, integração com ViaCEP.",
+        "en": "Look up Brazilian postal codes (CEP) by code or address. Clean dark interface, no ads, ViaCEP integration.",
+        "es": "Consulta CEPs de Brasil por código o dirección. Interfaz oscura y limpia, sin anuncios, integración con ViaCEP."
       },
       "twitterTitle": {
         "pt": "BuscaCep_las — Consulta de CEP para Android",

@@ -38,7 +38,7 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="BuscaCep_las — Consulta de CEP de Brasil para Android" />
-  <meta property="og:description" content="Consulta cualquier CEP de Brasil por código o dirección. Interfaz oscura y limpia, sin anuncios, integración con ViaCEP." />
+  <meta property="og:description" content="Consulta CEPs de Brasil por código o dirección. Interfaz oscura y limpia, sin anuncios, integración con ViaCEP." />
   <meta property="og:url" content="https://leankar.dev/es/apps/buscacep.html" />
   <meta property="og:image" content="https://leankar.dev/assets/og/es/buscacep.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
@@ -168,7 +168,7 @@
             <img src="/assets/logos/buscacep-280.webp" width="140" height="140" alt="BuscaCep_las" class="app-page-logo" />
             <span class="app-category"><span>Utilidades</span></span>
             <h1><span class="gradient-text">BuscaCep</span>_las</h1>
-            <p class="app-tagline"><span>Consulta cualquier CEP de Brasil por código o por dirección, en segundos.</span></p>
+            <p class="app-tagline"><span>Consulta CEPs de Brasil por código o por dirección, en segundos.</span></p>
             <div class="app-tags"><span class="tag">Flutter</span> <span class="tag">Riverpod</span> <span class="tag">ViaCEP</span></div>
             <ul class="app-trust">
               <li>Gratis</li>
@@ -205,7 +205,7 @@
         <li class="app-benefit">
           <svg class="app-benefit-ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
           <h3>¿No sabes el CEP? Busca</h3>
-          <p>Busca por estado, ciudad y calle y mira todos los CEPs de la calle en una lista.</p>
+          <p>Busca por estado, ciudad y calle y mira los CEPs de la calle en una lista.</p>
         </li>
         <li class="app-benefit">
           <svg class="app-benefit-ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
@@ -239,8 +239,8 @@
         </figure>
         <figure class="app-shot app-shot--bare">
           <img src="/assets/apps/buscacep/05-lista-enderecos.webp" width="540" height="960" loading="lazy" decoding="async"
-               alt="Lista con todos los CEPs encontrados para la calle" />
-          <figcaption>Todos los CEPs de la calle</figcaption>
+               alt="Lista con los CEPs encontrados para la calle" />
+          <figcaption>CEPs de la calle</figcaption>
         </figure>
         <figure class="app-shot app-shot--bare">
           <img src="/assets/apps/buscacep/06-configuracoes.webp" width="540" height="960" loading="lazy" decoding="async"
@@ -285,7 +285,7 @@
       <section class="app-section reveal" id="sobre" aria-labelledby="sobre-title">
         <h2 id="sobre-title">Sobre la app</h2>
       <p>BuscaCep_las surgió de una necesidad concreta: durante las compras online, completar formularios de dirección con CEPs que no tienes memorizados es una fricción pequeña pero molesta. La app resuelve esto con una interfaz directa — campo de entrada, botón de búsqueda, resultado claro.</p>
-      <p>La integración usa la <strong>API ViaCEP</strong>, un servicio público mantenido por la comunidad de desarrolladores brasileños, que cubre todos los CEPs de Brasil con datos actualizados. Las solicitudes se hacen con <strong>Dio</strong>, y los fallos de conexión o del servicio se convierten en mensajes claros en pantalla.</p>
+      <p>La integración usa la <strong>API ViaCEP</strong>, un webservice gratuito de consulta de CEPs de Brasil. Las solicitudes se hacen con <strong>Dio</strong>, y los fallos de conexión o del servicio se convierten en mensajes claros en pantalla.</p>
       <p>La búsqueda por dirección es especialmente útil cuando conoces la calle pero no el CEP: basta con indicar el estado, la ciudad y la calle para recibir una lista con los CEPs correspondientes. Ideal para validar direcciones de clientes o localizar CEPs de barrios específicos.</p>
       <p>La gestión de estado se hace con <strong>Riverpod</strong>: cada consulta genera un estado reactivo (cargando, éxito, error) que la UI consume directamente, sin boilerplate. Esto mantiene la interfaz responsiva y el código organizado a medida que crece la complejidad.</p>
       <p>La app no almacena ningún historial de consultas, no pide permisos más allá del acceso a internet y no muestra ningún tipo de anuncio. Gratis sin letra pequeña.</p>
@@ -314,7 +314,7 @@
             <span>¿Qué API se usa para consultar los CEPs?</span><span class="faq-icon" aria-hidden="true">+</span>
           </button>
           <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
-            <div class="faq-answer-inner">La app usa la API pública <strong>ViaCEP</strong> (viacep.com.br), un servicio gratuito y ampliamente usado en Brasil que cubre todos los CEPs del territorio nacional con datos actualizados. La solicitud se hace directamente desde la app a la API sin ningún intermediario.</div>
+            <div class="faq-answer-inner">La app usa la API pública <strong>ViaCEP</strong> (viacep.com.br), un servicio gratuito y ampliamente usado en Brasil. La solicitud se hace directamente desde la app a la API sin ningún intermediario.</div>
           </div>
         </li>
 
@@ -350,7 +350,7 @@
             <span>¿Cómo funciona la búsqueda por dirección?</span><span class="faq-icon" aria-hidden="true">+</span>
           </button>
           <div class="faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5">
-            <div class="faq-answer-inner">En la pestaña de búsqueda por dirección, indica el estado (código de 2 letras, ej: SP), la ciudad y la calle (nombre de la calle, avenida, etc.). La app consulta ViaCEP y devuelve una lista con todos los CEPs que corresponden a la dirección indicada.</div>
+            <div class="faq-answer-inner">En la pestaña de búsqueda por dirección, indica el estado (código de 2 letras, ej: SP), la ciudad y la calle (nombre de la calle, avenida, etc.). La app consulta ViaCEP y devuelve una lista con los CEPs que corresponden a la dirección indicada, como máximo 50, que es el límite de ViaCEP.</div>
           </div>
         </li>
 
@@ -375,7 +375,7 @@
       </section>
 
       <div class="article-cta reveal">
-        <p>Consulta cualquier CEP de Brasil. Gratis, rápido y sin anuncios.</p>
+        <p>Consulta CEPs de Brasil. Gratis, rápido y sin anuncios.</p>
         <a href="https://play.google.com/store/apps/details?id=dev.leankar.buscaceplas&pcampaignid=web_share"
           class="btn btn-primary" target="_blank" rel="noopener noreferrer">Descargar en Google Play</a>
       </div>

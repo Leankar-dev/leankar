@@ -428,12 +428,12 @@ const TRANSLATIONS = {
   },
 
   // ── BUSCACEP ───────────────────────────────────────────────
-  'cep.lead': { pt: "Consulte qualquer CEP do Brasil por código ou por endereço, em segundos.", en: "Look up any postal code (CEP) in Brazil by code or by address, in seconds.", es: "Consulta cualquier CEP de Brasil por código o por dirección, en segundos." },
+  'cep.lead': { pt: "Consulte CEPs do Brasil por código ou por endereço, em segundos.", en: "Look up Brazilian postal codes (CEP) by code or by address, in seconds.", es: "Consulta CEPs de Brasil por código o por dirección, en segundos." },
   'cep.trust-source': { pt: "Dados públicos do ViaCEP", en: "Public data from ViaCEP", es: "Datos públicos de ViaCEP" },
   'cep.benefit1-t': { pt: "CEP em segundos", en: "Postal code in seconds", es: "CEP en segundos" },
   'cep.benefit1-d': { pt: "Ao completar os 8 dígitos a busca é feita sozinha e o endereço já aparece formatado.", en: "Once you enter the 8 digits the search runs by itself and the address appears already formatted.", es: "Al completar los 8 dígitos la búsqueda se hace sola y la dirección aparece ya formateada." },
   'cep.benefit2-t': { pt: "Não sabe o CEP? Busque", en: "Don’t know the CEP? Search", es: "¿No sabes el CEP? Busca" },
-  'cep.benefit2-d': { pt: "Pesquise por UF, cidade e logradouro e veja todos os CEPs da rua em uma lista.", en: "Search by state, city and street and see every CEP on the street in a list.", es: "Busca por estado, ciudad y calle y mira todos los CEPs de la calle en una lista." },
+  'cep.benefit2-d': { pt: "Pesquise por UF, cidade e logradouro e veja os CEPs da rua em uma lista.", en: "Search by state, city and street and see the CEPs on the street in a list.", es: "Busca por estado, ciudad y calle y mira los CEPs de la calle en una lista." },
   'cep.benefit3-t': { pt: "Copie com um toque", en: "Copy with one tap", es: "Copia con un toque" },
   'cep.benefit3-d': { pt: "Copie o CEP ou o endereço completo e consulte bairro, cidade, estado, DDD e código IBGE.", en: "Copy the CEP or the full address and check the neighborhood, city, state, area code and IBGE code.", es: "Copia el CEP o la dirección completa y consulta barrio, ciudad, estado, código de área y código IBGE." },
   'cep.shot1-alt': { pt: "Resultado da busca do CEP 01310-100 com o endereço formatado", en: "Search result for CEP 01310-100 with the formatted address", es: "Resultado de la búsqueda del CEP 01310-100 con la dirección formateada" },
@@ -443,8 +443,8 @@ const TRANSLATIONS = {
   'cep.shot3-cap': { pt: "Endereço completo", en: "Full address", es: "Dirección completa" },
   'cep.shot4-alt': { pt: "Busca por endereço com UF, cidade e logradouro", en: "Address search with state, city and street", es: "Búsqueda por dirección con estado, ciudad y calle" },
   'cep.shot4-cap': { pt: "Busca por endereço", en: "Address search", es: "Búsqueda por dirección" },
-  'cep.shot5-alt': { pt: "Lista com todos os CEPs encontrados para a rua", en: "List with all the CEPs found for the street", es: "Lista con todos los CEPs encontrados para la calle" },
-  'cep.shot5-cap': { pt: "Todos os CEPs da rua", en: "Every CEP on the street", es: "Todos los CEPs de la calle" },
+  'cep.shot5-alt': { pt: "Lista com os CEPs encontrados para a rua", en: "List with the CEPs found for the street", es: "Lista con los CEPs encontrados para la calle" },
+  'cep.shot5-cap': { pt: "CEPs da rua", en: "CEPs on the street", es: "CEPs de la calle" },
   'cep.shot6-alt': { pt: "Tela de configurações com a fonte dos dados: a API pública ViaCEP", en: "Settings screen with the data source: the public ViaCEP API", es: "Pantalla de configuración con la fuente de los datos: la API pública ViaCEP" },
   'cep.shot6-cap': { pt: "Dados públicos (ViaCEP)", en: "Public data (ViaCEP)", es: "Datos públicos (ViaCEP)" },
   'cep.shot7-alt': { pt: "Aviso de que o app é independente e sem vínculo com o governo", en: "Notice that the app is independent and has no ties to the government", es: "Aviso de que la app es independiente y no tiene vínculo con el gobierno" },
@@ -482,9 +482,9 @@ const TRANSLATIONS = {
     es: 'BuscaCep_las surgió de una necesidad concreta: durante las compras online, completar formularios de dirección con CEPs que no tienes memorizados es una fricción pequeña pero molesta. La app resuelve esto con una interfaz directa — campo de entrada, botón de búsqueda, resultado claro.',
   },
   'cep.about-p2': {
-    pt: 'A integração usa a <strong>API ViaCEP</strong>, serviço público mantido pela comunidade de desenvolvedores brasileiros, que cobre todos os CEPs do Brasil com dados atualizados. As requisições são feitas com <strong>Dio</strong>, e as falhas de conexão ou do serviço viram mensagens claras na tela.',
-    en: 'The integration uses the <strong>ViaCEP API</strong>, a public service maintained by the Brazilian developer community, covering every CEP in Brazil with up-to-date data. Requests are made with <strong>Dio</strong>, and connection or service failures turn into clear on-screen messages.',
-    es: 'La integración usa la <strong>API ViaCEP</strong>, un servicio público mantenido por la comunidad de desarrolladores brasileños, que cubre todos los CEPs de Brasil con datos actualizados. Las solicitudes se hacen con <strong>Dio</strong>, y los fallos de conexión o del servicio se convierten en mensajes claros en pantalla.',
+    pt: 'A integração usa a <strong>API ViaCEP</strong>, um webservice gratuito de consulta de CEPs do Brasil. As requisições são feitas com <strong>Dio</strong>, e as falhas de conexão ou do serviço viram mensagens claras na tela.',
+    en: 'The integration uses the <strong>ViaCEP API</strong>, a free web service for looking up Brazilian postal codes. Requests are made with <strong>Dio</strong>, and connection or service failures turn into clear on-screen messages.',
+    es: 'La integración usa la <strong>API ViaCEP</strong>, un webservice gratuito de consulta de CEPs de Brasil. Las solicitudes se hacen con <strong>Dio</strong>, y los fallos de conexión o del servicio se convierten en mensajes claros en pantalla.',
   },
   'cep.about-p3': {
     pt: 'A busca por endereço é especialmente útil quando se conhece a rua mas não o CEP: basta informar o estado (UF), a cidade e o logradouro para receber uma lista com os CEPs correspondentes. Ideal para validar endereços de clientes ou localizar CEPs de bairros específicos.',
@@ -503,9 +503,9 @@ const TRANSLATIONS = {
   },
   'cep.faq1-q': { pt: 'Que API é usada para consultar os CEPs?', en: 'Which API is used to look up CEPs?', es: '¿Qué API se usa para consultar los CEPs?' },
   'cep.faq1-a': {
-    pt: 'O app usa a API pública <strong>ViaCEP</strong> (viacep.com.br), um serviço gratuito e amplamente utilizado no Brasil que cobre todos os CEPs do território nacional com dados atualizados. A requisição é feita diretamente do app para a API sem nenhum intermediário.',
-    en: 'The app uses the public <strong>ViaCEP</strong> API (viacep.com.br), a free, widely used service in Brazil that covers every CEP in the country with up-to-date data. The request goes directly from the app to the API with no intermediary.',
-    es: 'La app usa la API pública <strong>ViaCEP</strong> (viacep.com.br), un servicio gratuito y ampliamente usado en Brasil que cubre todos los CEPs del territorio nacional con datos actualizados. La solicitud se hace directamente desde la app a la API sin ningún intermediario.',
+    pt: 'O app usa a API pública <strong>ViaCEP</strong> (viacep.com.br), um serviço gratuito e amplamente utilizado no Brasil. A requisição é feita diretamente do app para a API sem nenhum intermediário.',
+    en: 'The app uses the public <strong>ViaCEP</strong> API (viacep.com.br), a free, widely used service in Brazil. The request goes directly from the app to the API with no intermediary.',
+    es: 'La app usa la API pública <strong>ViaCEP</strong> (viacep.com.br), un servicio gratuito y ampliamente usado en Brasil. La solicitud se hace directamente desde la app a la API sin ningún intermediario.',
   },
   'cep.faq2-q': { pt: 'O app funciona sem internet?', en: 'Does the app work without internet?', es: '¿La app funciona sin internet?' },
   'cep.faq2-a': {
@@ -527,9 +527,9 @@ const TRANSLATIONS = {
   },
   'cep.faq5-q': { pt: 'Como funciona a busca por endereço?', en: 'How does the address search work?', es: '¿Cómo funciona la búsqueda por dirección?' },
   'cep.faq5-a': {
-    pt: 'Na aba de busca por endereço, informe o estado (UF de 2 letras, ex: SP), a cidade e o logradouro (nome da rua, avenida etc.). O app consulta a ViaCEP e retorna uma lista com todos os CEPs que correspondem ao endereço informado.',
-    en: 'On the address search tab, enter the state (2-letter code, e.g. SP), the city, and the street name. The app queries ViaCEP and returns a list of every CEP matching the address you entered.',
-    es: 'En la pestaña de búsqueda por dirección, indica el estado (código de 2 letras, ej: SP), la ciudad y la calle (nombre de la calle, avenida, etc.). La app consulta ViaCEP y devuelve una lista con todos los CEPs que corresponden a la dirección indicada.',
+    pt: 'Na aba de busca por endereço, informe o estado (UF de 2 letras, ex: SP), a cidade e o logradouro (nome da rua, avenida etc.). O app consulta a ViaCEP e retorna uma lista com os CEPs que correspondem ao endereço informado, no máximo 50, que é o limite do ViaCEP.',
+    en: 'On the address search tab, enter the state (2-letter code, e.g. SP), the city, and the street name. The app queries ViaCEP and returns a list of the CEPs matching the address you entered, up to 50, which is the ViaCEP limit.',
+    es: 'En la pestaña de búsqueda por dirección, indica el estado (código de 2 letras, ej: SP), la ciudad y la calle (nombre de la calle, avenida, etc.). La app consulta ViaCEP y devuelve una lista con los CEPs que corresponden a la dirección indicada, como máximo 50, que es el límite de ViaCEP.',
   },
   'cep.faq6-q': { pt: 'O app coleta ou armazena meus dados?', en: 'Does the app collect or store my data?', es: '¿La app recopila o almacena mis datos?' },
   'cep.faq6-a': {
@@ -549,9 +549,9 @@ const TRANSLATIONS = {
     es: "No. BuscaCep es una app independiente, sin vínculo con Correios, el IBGE ni ninguna entidad gubernamental. Solo consulta los datos públicos de la API ViaCEP. El mismo aviso aparece en la pantalla de Configuración de la app.",
   },
   'cep.cta-text': {
-    pt: 'Consulte qualquer CEP do Brasil. Gratuito, rápido e sem anúncios.',
-    en: 'Look up any CEP in Brazil. Free, fast, and ad-free.',
-    es: 'Consulta cualquier CEP de Brasil. Gratis, rápido y sin anuncios.',
+    pt: 'Consulte CEPs do Brasil. Gratuito, rápido e sem anúncios.',
+    en: 'Look up Brazilian CEPs. Free, fast, and ad-free.',
+    es: 'Consulta CEPs de Brasil. Gratis, rápido y sin anuncios.',
   },
 
   // ── LISTA DA CASA ──────────────────────────────────────────

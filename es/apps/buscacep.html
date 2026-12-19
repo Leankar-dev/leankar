@@ -18,9 +18,9 @@
              object-src 'none';
              form-action 'none';" />
   <meta name="description"
-    content="BuscaCep_las — app Flutter para Android para consultar CEP (códigos postales de Brasil) con ViaCEP. Búsqueda por código o dirección. Interfaz oscura y limpia, gratis, sin anuncios." />
+    content="BuscaCep_Las — app Flutter para Android para consultar CEP (códigos postales de Brasil) con ViaCEP. Búsqueda por código o dirección. Interfaz oscura y limpia, gratis, sin anuncios." />
   <meta name="robots" content="index, follow" />
-  <title>BuscaCep_las — Consulta de CEP (código postal de Brasil) para Android | leankar.dev</title>
+  <title>BuscaCep_Las — Consulta de CEP (código postal de Brasil) para Android | leankar.dev</title>
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="/assets/logos/apple-touch-icon.png" />
   <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
@@ -37,7 +37,7 @@
   <!-- /i18n:hreflang -->
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="BuscaCep_las — Consulta de CEP de Brasil para Android" />
+  <meta property="og:title" content="BuscaCep_Las — Consulta de CEP de Brasil para Android" />
   <meta property="og:description" content="Consulta CEPs de Brasil por código o dirección. Interfaz oscura y limpia, sin anuncios, integración con ViaCEP." />
   <meta property="og:url" content="https://leankar.dev/es/apps/buscacep.html" />
   <meta property="og:image" content="https://leankar.dev/assets/og/es/buscacep.jpg" />
@@ -51,7 +51,7 @@
   <meta property="og:site_name" content="leankar.dev" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="BuscaCep_las — Consulta de CEP de Brasil para Android" />
+  <meta name="twitter:title" content="BuscaCep_Las — Consulta de CEP de Brasil para Android" />
   <meta name="twitter:description" content="Consulta CEP de Brasil por código o dirección. Integración con ViaCEP, Flutter, gratis y sin anuncios." />
   <meta name="twitter:image" content="https://leankar.dev/assets/og/es/buscacep.jpg" />
   <meta name="twitter:image:alt" content="Ícono y nombre de la app BuscaCep_las, con la frase: Consulta cualquier CEP de Brasil por código o por dirección, en segundos." />
@@ -60,7 +60,7 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "BuscaCep_las",
+    "name": "BuscaCep_Las",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Android",
     "offers": {
@@ -92,8 +92,8 @@
     ],
     "video": {
       "@type": "VideoObject",
-      "name": "BuscaCep_las — video de presentación",
-      "description": "Presentación de BuscaCep_las: consulta de CEP por código o por dirección, con el resultado completo de ViaCEP.",
+      "name": "BuscaCep_Las — video de presentación",
+      "description": "Presentación de BuscaCep_Las: consulta de CEP por código o por dirección, con el resultado completo de ViaCEP.",
       "thumbnailUrl": "https://leankar.dev/assets/videos/busca-cep-las-poster.jpg",
       "contentUrl": "https://leankar.dev/assets/videos/busca-cep-las.mp4",
       "uploadDate": "2026-11-01",
@@ -165,7 +165,7 @@
         <a href="/es/#apps" class="back-link">← Todas las apps</a>
         <div class="app-page-hero-inner">
           <div class="app-page-meta">
-            <img src="/assets/logos/buscacep-280.webp" width="140" height="140" alt="BuscaCep_las" class="app-page-logo" />
+            <img src="/assets/logos/buscacep-280.webp" width="140" height="140" alt="BuscaCep_Las" class="app-page-logo" />
             <span class="app-category"><span>Utilidades</span></span>
             <h1><span class="gradient-text">BuscaCep</span>_las</h1>
             <p class="app-tagline"><span>Consulta CEPs de Brasil por código o por dirección, en segundos.</span></p>
@@ -260,7 +260,7 @@
         <div class="app-video app-video--page">
           <video controls playsinline preload="none" poster="/assets/videos/busca-cep-las-poster.jpg"
             width="1280" height="720"
-            aria-label="Video de presentación de BuscaCep_las">
+            aria-label="Video de presentación de BuscaCep_Las">
             <source src="/assets/videos/busca-cep-las.mp4" type="video/mp4" />
             <span>Tu navegador no admite video HTML5.</span>
           </video>
@@ -284,12 +284,12 @@
 
       <section class="app-section reveal" id="sobre" aria-labelledby="sobre-title">
         <h2 id="sobre-title">Sobre la app</h2>
-      <p>BuscaCep_las surgió de una necesidad concreta: durante las compras online, completar formularios de dirección con CEPs que no tienes memorizados es una fricción pequeña pero molesta. La app resuelve esto con una interfaz directa — campo de entrada, botón de búsqueda, resultado claro.</p>
+      <p>BuscaCep_Las surgió de una necesidad concreta: durante las compras online, completar formularios de dirección con CEPs que no tienes memorizados es una fricción pequeña pero molesta. La app resuelve esto con una interfaz directa — campo de entrada, botón de búsqueda, resultado claro.</p>
       <p>La integración usa la <strong>API ViaCEP</strong>, un webservice gratuito de consulta de CEPs de Brasil. Las solicitudes se hacen con <strong>Dio</strong>, y los fallos de conexión o del servicio se convierten en mensajes claros en pantalla.</p>
       <p>La búsqueda por dirección es especialmente útil cuando conoces la calle pero no el CEP: basta con indicar el estado, la ciudad y la calle para recibir una lista con los CEPs correspondientes. Ideal para validar direcciones de clientes o localizar CEPs de barrios específicos.</p>
       <p>La gestión de estado se hace con <strong>Riverpod</strong>: cada consulta genera un estado reactivo (cargando, éxito, error) que la UI consume directamente, sin boilerplate. Esto mantiene la interfaz responsiva y el código organizado a medida que crece la complejidad.</p>
       <p>La app no almacena ningún historial de consultas, no pide permisos más allá del acceso a internet y no muestra ningún tipo de anuncio. Gratis sin letra pequeña.</p>
-      <p>BuscaCep_las es una app independiente: no es una app oficial del gobierno brasileño y no tiene vínculo con Correios, el IBGE ni ninguna entidad gubernamental. Solo consulta datos públicos proporcionados por la API ViaCEP.</p>
+      <p>BuscaCep_Las es una app independiente: no es una app oficial del gobierno brasileño y no tiene vínculo con Correios, el IBGE ni ninguna entidad gubernamental. Solo consulta datos públicos proporcionados por la API ViaCEP.</p>
       </section>
 
       <section class="app-section reveal" id="requisitos" aria-labelledby="req-title">
@@ -332,7 +332,7 @@
             <span>¿Puedo buscar códigos postales de otros países?</span><span class="faq-icon" aria-hidden="true">+</span>
           </button>
           <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
-            <div class="faq-answer-inner">No, BuscaCep_las está especializado en los CEPs brasileños. La API ViaCEP solo cubre Brasil. Para otros países sería necesario integrar APIs diferentes, algo que no está en los planes actuales de la app.</div>
+            <div class="faq-answer-inner">No, BuscaCep_Las está especializado en los CEPs brasileños. La API ViaCEP solo cubre Brasil. Para otros países sería necesario integrar APIs diferentes, algo que no está en los planes actuales de la app.</div>
           </div>
         </li>
 

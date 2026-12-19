@@ -174,7 +174,7 @@ const TRANSLATIONS = {
   'apps.damas-video-label': { pt: 'Vídeo de apresentação do Damas Evolution', en: 'Damas Evolution trailer', es: 'Video de presentación de Damas Evolution' },
   'apps.calc-video-label': { pt: 'Vídeo de apresentação da Calculadora Leankar', en: 'Calculadora Leankar trailer', es: 'Video de presentación de Calculadora Leankar' },
   'apps.calc-video-fallback': { pt: 'Seu navegador não suporta vídeo HTML5.', en: 'Your browser does not support HTML5 video.', es: 'Tu navegador no admite video HTML5.' },
-  'apps.cep-video-label': { pt: 'Vídeo de apresentação do BuscaCep_las', en: 'BuscaCep_las trailer', es: 'Video de presentación de BuscaCep_las' },
+  'apps.cep-video-label': { pt: 'Vídeo de apresentação do BuscaCep_Las', en: 'BuscaCep_Las trailer', es: 'Video de presentación de BuscaCep_Las' },
   'apps.cep-video-fallback': { pt: 'Seu navegador não suporta vídeo HTML5.', en: 'Your browser does not support HTML5 video.', es: 'Tu navegador no admite video HTML5.' },
   'apps.word-video-label': { pt: 'Vídeo de apresentação do Word Evolution', en: 'Word Evolution trailer', es: 'Video de presentación de Word Evolution' },
   'apps.word-video-fallback': { pt: 'Seu navegador não suporta vídeo HTML5.', en: 'Your browser does not support HTML5 video.', es: 'Tu navegador no admite video HTML5.' },
@@ -477,9 +477,9 @@ const TRANSLATIONS = {
     es: "Búsqueda automática al completar los 8 dígitos, con máscara 00000-000",
   },
   'cep.about-p1': {
-    pt: 'O BuscaCep_las surgiu de uma necessidade concreta: durante compras online, preencher formulários de endereço com CEPs que não estão de cabeça é uma fricção pequena, mas irritante. O app resolve isso com uma interface direta — campo de entrada, botão de busca, resultado com clareza.',
-    en: "BuscaCep_las came from a real need: during online shopping, filling out address forms with CEPs you don't have memorized is a small but annoying friction. The app solves this with a straightforward interface — input field, search button, clear result.",
-    es: 'BuscaCep_las surgió de una necesidad concreta: durante las compras online, completar formularios de dirección con CEPs que no tienes memorizados es una fricción pequeña pero molesta. La app resuelve esto con una interfaz directa — campo de entrada, botón de búsqueda, resultado claro.',
+    pt: 'O BuscaCep_Las surgiu de uma necessidade concreta: durante compras online, preencher formulários de endereço com CEPs que não estão de cabeça é uma fricção pequena, mas irritante. O app resolve isso com uma interface direta — campo de entrada, botão de busca, resultado com clareza.',
+    en: "BuscaCep_Las came from a real need: during online shopping, filling out address forms with CEPs you don't have memorized is a small but annoying friction. The app solves this with a straightforward interface — input field, search button, clear result.",
+    es: 'BuscaCep_Las surgió de una necesidad concreta: durante las compras online, completar formularios de dirección con CEPs que no tienes memorizados es una fricción pequeña pero molesta. La app resuelve esto con una interfaz directa — campo de entrada, botón de búsqueda, resultado claro.',
   },
   'cep.about-p2': {
     pt: 'A integração usa a <strong>API ViaCEP</strong>, um webservice gratuito de consulta de CEPs do Brasil. As requisições são feitas com <strong>Dio</strong>, e as falhas de conexão ou do serviço viram mensagens claras na tela.',
@@ -515,9 +515,9 @@ const TRANSLATIONS = {
   },
   'cep.faq3-q': { pt: 'Consigo buscar CEPs de outros países?', en: 'Can I look up postal codes from other countries?', es: '¿Puedo buscar códigos postales de otros países?' },
   'cep.faq3-a': {
-    pt: 'Não, o BuscaCep_las é especializado nos CEPs brasileiros. A API ViaCEP cobre apenas o Brasil. Para outros países seria necessário integrar APIs diferentes, o que não está nos planos atuais do app.',
-    en: "No, BuscaCep_las is specialized in Brazilian CEPs. The ViaCEP API only covers Brazil. Other countries would require integrating different APIs, which isn't in the app's current plans.",
-    es: 'No, BuscaCep_las está especializado en los CEPs brasileños. La API ViaCEP solo cubre Brasil. Para otros países sería necesario integrar APIs diferentes, algo que no está en los planes actuales de la app.',
+    pt: 'Não, o BuscaCep_Las é especializado nos CEPs brasileiros. A API ViaCEP cobre apenas o Brasil. Para outros países seria necessário integrar APIs diferentes, o que não está nos planos atuais do app.',
+    en: "No, BuscaCep_Las is specialized in Brazilian CEPs. The ViaCEP API only covers Brazil. Other countries would require integrating different APIs, which isn't in the app's current plans.",
+    es: 'No, BuscaCep_Las está especializado en los CEPs brasileños. La API ViaCEP solo cubre Brasil. Para otros países sería necesario integrar APIs diferentes, algo que no está en los planes actuales de la app.',
   },
   'cep.faq4-q': { pt: 'O app é gratuito?', en: 'Is the app free?', es: '¿La app es gratuita?' },
   'cep.faq4-a': {
@@ -538,9 +538,9 @@ const TRANSLATIONS = {
     es: 'No. La app no almacena historial de consultas, no recopila datos personales y no pide ningún permiso de Android más allá del acceso a internet. Cada consulta es independiente y se descarta después de mostrar el resultado.',
   },
   'cep.about-p6': {
-    pt: "O BuscaCep_las é um aplicativo independente: não é oficial do governo brasileiro e não tem vínculo com os Correios, o IBGE ou qualquer entidade governamental. Ele apenas consulta dados públicos disponibilizados pela API ViaCEP.",
-    en: "BuscaCep_las is an independent app: it is not an official Brazilian government app and has no affiliation with Correios, IBGE, or any government entity. It only queries public data provided by the ViaCEP API.",
-    es: "BuscaCep_las es una app independiente: no es una app oficial del gobierno brasileño y no tiene vínculo con Correios, el IBGE ni ninguna entidad gubernamental. Solo consulta datos públicos proporcionados por la API ViaCEP.",
+    pt: "O BuscaCep_Las é um aplicativo independente: não é oficial do governo brasileiro e não tem vínculo com os Correios, o IBGE ou qualquer entidade governamental. Ele apenas consulta dados públicos disponibilizados pela API ViaCEP.",
+    en: "BuscaCep_Las is an independent app: it is not an official Brazilian government app and has no affiliation with Correios, IBGE, or any government entity. It only queries public data provided by the ViaCEP API.",
+    es: "BuscaCep_Las es una app independiente: no es una app oficial del gobierno brasileño y no tiene vínculo con Correios, el IBGE ni ninguna entidad gubernamental. Solo consulta datos públicos proporcionados por la API ViaCEP.",
   },
   'cep.faq7-q': { pt: "O BuscaCep é um app oficial dos Correios ou do governo?", en: "Is BuscaCep an official Correios or government app?", es: "¿BuscaCep es una app oficial de Correios o del gobierno?" },
   'cep.faq7-a': {

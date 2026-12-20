@@ -23,7 +23,7 @@ Comandos:
 |---|---|
 | `node scripts/build-i18n.mjs` | escreve os arquivos que mudaram e imprime o resumo (`escritos` / `inalterados`) |
 | `node scripts/build-i18n.mjs --check` | não escreve; lista o que está desatualizado e sai com 1 |
-| `node scripts/build-i18n.mjs --only apps/damas-evolution.html` | só essa fonte (não mexe no sitemap) |
+| `node scripts/build-i18n.mjs --only apps/word-evolution.html` | só essa fonte (não mexe no sitemap) |
 | `node scripts/build-i18n.mjs --identity` | teste de identidade: o texto do `strings.js` em PT tem de ser igual ao da fonte |
 | `node scripts/build-i18n.mjs --update-pt` | copia o texto PT atual das fontes para o `pt` do `meta.json` e **lista** o que mudou (não mexe em en/es) |
 

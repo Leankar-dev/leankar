@@ -4,7 +4,7 @@
 //
 //   node scripts/build-i18n.mjs              escreve /en e /es e sincroniza as regiões gerenciadas das fontes PT
 //   node scripts/build-i18n.mjs --check      não escreve; sai com código 1 se algo estiver desatualizado
-//   node scripts/build-i18n.mjs --only apps/damas-evolution.html     só essa fonte
+//   node scripts/build-i18n.mjs --only apps/word-evolution.html     só essa fonte
 //   node scripts/build-i18n.mjs --update-pt  copia o texto PT atual das fontes para o "pt" do meta.json e lista o que mudou (revise EN/ES)
 //   node scripts/build-i18n.mjs --identity   teste de identidade: com L=pt o texto visível tem de ser igual ao da fonte
 //

@@ -1,8 +1,8 @@
 {
   "_v": 2,
   "index.html": {
-    "hash": "45ba61b32ded39c5",
-    "lastmod": "2026-12-19"
+    "hash": "460c4542c684a230",
+    "lastmod": "2026-12-20"
   },
   "privacy.html": {
     "hash": "f43d0cdc90a4f482",
@@ -38,10 +38,6 @@
   },
   "apps/my-car-las.html": {
     "hash": "286a74f0841170f4",
-    "lastmod": "2026-11-15"
-  },
-  "apps/damas-evolution.html": {
-    "hash": "c0add9f4cb27529c",
     "lastmod": "2026-11-15"
   }
 }

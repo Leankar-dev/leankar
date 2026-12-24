@@ -1,8 +1,8 @@
 {
   "_v": 2,
   "index.html": {
-    "hash": "460c4542c684a230",
-    "lastmod": "2026-12-20"
+    "hash": "46aeb278466c45d1",
+    "lastmod": "2026-12-24"
   },
   "privacy.html": {
     "hash": "f43d0cdc90a4f482",
@@ -22,10 +22,6 @@
   },
   "blog/campo-minado-flutter-algoritmo-geracao-tabuleiro.html": {
     "hash": "2f9de44a4592bab0",
-    "lastmod": "2026-11-15"
-  },
-  "apps/calculadora-leankar.html": {
-    "hash": "3c4eac2b5351c0ea",
     "lastmod": "2026-11-15"
   },
   "apps/word-evolution.html": {

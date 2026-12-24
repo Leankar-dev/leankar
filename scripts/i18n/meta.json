@@ -1,126 +1,4 @@
 {
-  "apps/calculadora-leankar.html": {
-    "head": {
-      "title": {
-        "pt": "Calculadora Leankar — App Flutter Android | leankar.dev",
-        "en": "Calculadora Leankar — Flutter Android App | leankar.dev",
-        "es": "Calculadora Leankar — App Flutter para Android | leankar.dev"
-      },
-      "description": {
-        "pt": "Calculadora Leankar — app Flutter para Android com calculadora básica e científica, design neumórfico, histórico de cálculos, IMC e múltiplos temas. Gratuito, com banner de anúncios opcional no Android.",
-        "en": "Calculadora Leankar — Flutter app for Android with a basic and scientific calculator, neumorphic design, calculation history, BMI and multiple themes. Free, with an optional ad banner on Android.",
-        "es": "Calculadora Leankar — app Flutter para Android con calculadora básica y científica, diseño neumórfico, historial de cálculos, IMC y varios temas. Gratis, con banner de anuncios opcional en Android."
-      },
-      "ogTitle": {
-        "pt": "Calculadora Leankar — App Flutter Android",
-        "en": "Calculadora Leankar — Flutter Android App",
-        "es": "Calculadora Leankar — App Flutter para Android"
-      },
-      "ogDescription": {
-        "pt": "Calculadora básica e científica para Android. Design neumórfico, histórico de cálculos, IMC e 5 idiomas. Gratuito, com anúncios opcionais.",
-        "en": "Basic and scientific calculator for Android. Neumorphic design, calculation history, BMI and 5 languages. Free, with optional ads.",
-        "es": "Calculadora básica y científica para Android. Diseño neumórfico, historial de cálculos, IMC y 5 idiomas. Gratis, con anuncios opcionales."
-      },
-      "twitterTitle": {
-        "pt": "Calculadora Leankar — App Flutter Android",
-        "en": "Calculadora Leankar — Flutter Android App",
-        "es": "Calculadora Leankar — App Flutter para Android"
-      },
-      "twitterDescription": {
-        "pt": "Calculadora Flutter básica e científica para Android. IMC, histórico e design neumórfico. Gratuita, com anúncios opcionais.",
-        "en": "Basic and scientific Flutter calculator for Android. BMI, history and neumorphic design. Free, with optional ads.",
-        "es": "Calculadora Flutter básica y científica para Android. IMC, historial y diseño neumórfico. Gratis, con anuncios opcionales."
-      },
-      "imageAlt": {
-        "pt": "Ícone e nome do app Calculadora Leankar, com a frase: Calculadora básica, científica e de IMC, com histórico e visual neumórfico.",
-        "en": "Calculadora Leankar app icon and name, with the line: Basic, scientific and BMI calculator, with history and a neumorphic look.",
-        "es": "Ícono y nombre de la app Calculadora Leankar, con la frase: Calculadora básica, científica y de IMC, con historial y diseño neumórfico."
-      }
-    },
-    "jsonld": [
-      {
-        "translate": {
-          "/softwareRequirements": {
-            "pt": "Android 7.0 ou superior",
-            "en": "Android 7.0 or higher",
-            "es": "Android 7.0 o superior"
-          },
-          "/description": {
-            "pt": "Calculadora básica e científica para Android com design neumórfico, histórico persistente de cálculos, calculadora de IMC, múltiplos temas e 5 idiomas. Gratuito, funciona sem internet, com banner de anúncios opcional no Android.",
-            "en": "Basic and scientific calculator for Android with neumorphic design, persistent calculation history, BMI calculator, multiple themes and 5 languages. Free, works without internet, with an optional ad banner on Android.",
-            "es": "Calculadora básica y científica para Android con diseño neumórfico, historial persistente de cálculos, calculadora de IMC, varios temas y 5 idiomas. Gratis, funciona sin internet, con banner de anuncios opcional en Android."
-          },
-          "/video/name": {
-            "pt": "Calculadora Leankar — vídeo de apresentação",
-            "en": "Calculadora Leankar — trailer",
-            "es": "Calculadora Leankar — video de presentación"
-          },
-          "/video/description": {
-            "pt": "Apresentação da Calculadora Leankar: design neumórfico, vírgula decimal, botão de porcentagem, IMC e histórico de cálculos.",
-            "en": "Calculadora Leankar trailer: neumorphic design, decimal comma, percentage button, BMI and calculation history.",
-            "es": "Presentación de Calculadora Leankar: diseño neumórfico, coma decimal, botón de porcentaje, IMC e historial de cálculos."
-          },
-          "/featureList/0": {
-            "pt": "Quatro operações básicas e porcentagem",
-            "en": "Four basic operations and percentage",
-            "es": "Cuatro operaciones básicas y porcentaje"
-          },
-          "/featureList/1": {
-            "pt": "Modo científico: trigonometria, logaritmos, potências, fatorial e memória",
-            "en": "Scientific mode: trigonometry, logarithms, powers, factorial and memory",
-            "es": "Modo científico: trigonometría, logaritmos, potencias, factorial y memoria"
-          },
-          "/featureList/2": {
-            "pt": "Cálculo de IMC com classificação OMS",
-            "en": "BMI calculation with WHO classification",
-            "es": "Cálculo de IMC con clasificación de la OMS"
-          },
-          "/featureList/3": {
-            "pt": "Histórico persistente de 50 cálculos",
-            "en": "Persistent history of 50 calculations",
-            "es": "Historial persistente de 50 cálculos"
-          },
-          "/featureList/4": {
-            "pt": "Temas claro, escuro e automático",
-            "en": "Light, dark and automatic themes",
-            "es": "Temas claro, oscuro y automático"
-          },
-          "/featureList/5": {
-            "pt": "Design Neumórfico",
-            "en": "Neumorphic design",
-            "es": "Diseño neumórfico"
-          },
-          "/featureList/6": {
-            "pt": "5 idiomas suportados",
-            "en": "5 supported languages",
-            "es": "5 idiomas compatibles"
-          },
-          "/featureList/7": {
-            "pt": "Funciona sem internet; anúncios opcionais (banner, só no Android)",
-            "en": "Works without internet; optional ads (banner, Android only)",
-            "es": "Funciona sin internet; anuncios opcionales (banner, solo en Android)"
-          }
-        },
-        "keep": [
-          "/name",
-          "/applicationCategory",
-          "/operatingSystem",
-          "/offers/price",
-          "/offers/priceCurrency",
-          "/installUrl",
-          "/image",
-          "/screenshot/*",
-          "/author/name",
-          "/author/url",
-          "/inLanguage/*",
-          "/video/thumbnailUrl",
-          "/video/contentUrl",
-          "/video/uploadDate",
-          "/video/duration"
-        ]
-      }
-    ]
-  },
   "apps/word-evolution.html": {
     "head": {
       "title": {
@@ -509,6 +387,11 @@
       },
       {
         "translate": {
+          "/0/url": {
+            "pt": "https://calculator.leankar.dev/",
+            "en": "https://calculator.leankar.dev/en/",
+            "es": "https://calculator.leankar.dev/es/"
+          },
           "/1/url": {
             "pt": "https://buscacep.leankar.dev/",
             "en": "https://buscacep.leankar.dev/en/",

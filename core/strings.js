@@ -49,9 +49,9 @@ const TRANSLATIONS = {
     es: 'Lo que empezó como curiosidad — entender cómo se construyen las apps que uso a diario — se convirtió en una pasión por el desarrollo de apps móviles. Soy desarrollador <strong>autodidacta</strong>: aprendí Flutter en la práctica, convirtiendo cada proyecto publicado en un laboratorio de evolución técnica y personal.',
   },
   'sobre.p2': {
-    pt: 'Em pouco mais de 3 anos com <strong>Flutter e Dart</strong>, construí dez projetos — seis apps Android no Google Play, um site web de jogos diversos e três apps em desenvolvimento ativo. Cada um nasceu de uma necessidade concreta: uma calculadora estilo neumórfico, um buscador de CEP ágil, um organizador de compras intuitivo, um campo minado reinventado. Problemas simples, resolvidos com capricho e atenção ao detalhe.',
-    en: "In just over 3 years with <strong>Flutter and Dart</strong>, I've built ten projects — six Android apps on Google Play, a website with assorted games, and three apps in active development. Each one came from a real need: a neumorphic-style calculator, a fast CEP lookup tool, an intuitive shopping list organizer, a reinvented minesweeper. Simple problems, solved with care and attention to detail.",
-    es: 'En poco más de 3 años con <strong>Flutter y Dart</strong>, construí diez proyectos — seis apps Android en Google Play, un sitio web de juegos variados y tres apps en desarrollo activo. Cada uno nació de una necesidad concreta: una calculadora estilo neumórfico, un buscador de CEP ágil, un organizador de compras intuitivo, un buscaminas reinventado. Problemas simples, resueltos con esmero y atención al detalle.',
+    pt: 'Em pouco mais de 3 anos com <strong>Flutter e Dart</strong>, construí onze projetos — seis apps Android no Google Play, dois sites de jogos e três apps em desenvolvimento ativo. Cada um nasceu de uma necessidade concreta: uma calculadora estilo neumórfico, um buscador de CEP ágil, um organizador de compras intuitivo, um campo minado reinventado. Problemas simples, resolvidos com capricho e atenção ao detalhe.',
+    en: "In just over 3 years with <strong>Flutter and Dart</strong>, I've built eleven projects — six Android apps on Google Play, two game websites, and three apps in active development. Each one came from a real need: a neumorphic-style calculator, a fast CEP lookup tool, an intuitive shopping list organizer, a reinvented minesweeper. Simple problems, solved with care and attention to detail.",
+    es: 'En poco más de 3 años con <strong>Flutter y Dart</strong>, construí once proyectos — seis apps Android en Google Play, dos sitios web de juegos y tres apps en desarrollo activo. Cada uno nació de una necesidad concreta: una calculadora estilo neumórfico, un buscador de CEP ágil, un organizador de compras intuitivo, un buscaminas reinventado. Problemas simples, resueltos con esmero y atención al detalle.',
   },
   'sobre.p3': {
     pt: 'Tecnicamente, trabalho com arquitetura <strong>MVVM</strong>, gerenciamento de estado com <strong>Riverpod</strong>, persistência local com <strong>Drift (SQLite)</strong> e integração com <strong>Firebase</strong> quando a nuvem agrega valor real à experiência. A preocupação com código limpo e separação de responsabilidades guia cada decisão — da estrutura de pastas ao design da interface.',
@@ -158,6 +158,13 @@ const TRANSLATIONS = {
   },
   'memory.trust-nosignup': { pt: 'Sem cadastro', en: 'No sign-up', es: 'Sin registro' },
   'memory.trust-langs': { pt: '3 idiomas', en: '3 languages', es: '3 idiomas' },
+  'boostkart.lead': {
+    pt: 'Corrida de kart em 3D com 5 pistas, itens e drift, no computador ou no celular.',
+    en: '3D kart racing with 5 tracks, items and drifting, on desktop or mobile.',
+    es: 'Carreras de karts en 3D con 5 pistas, objetos y derrapes, en el ordenador o el móvil.',
+  },
+  'boostkart.trust-lang': { pt: 'Em português', en: 'In Portuguese', es: 'En portugués' },
+  'boostkart.play': { pt: 'Jogar agora', en: 'Play now', es: 'Jugar ahora' },
   'apps.cat-veiculos':       { pt: 'Veículos',       en: 'Vehicles',     es: 'Vehículos' },
   'apps.cat-produtividade':  { pt: 'Produtividade', en: 'Productivity', es: 'Productividad' },
   'apps.cat-utilidades':     { pt: 'Utilidades',     en: 'Utilities',    es: 'Utilidades' },
